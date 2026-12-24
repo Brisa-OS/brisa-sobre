@@ -2,6 +2,10 @@ config BR2_PACKAGE_SOBRE
 	bool "sobre"
 	depends on BR2_PACKAGE_XORG7
 	select BR2_PACKAGE_XLIB_LIBX11
+	select BR2_PACKAGE_XLIB_LIBXTST
+	select BR2_PACKAGE_XLIB_LIBXI
 	select BR2_PACKAGE_CAIRO
+	depends on BR2_PACKAGE_MESA3D_OPENGL_EGL && BR2_PACKAGE_MESA3D_OPENGL_ES
 	help
 	  "Sobre o tablet": CPU, memória, bateria, Wi-Fi, GPU e armazenamento ao vivo (estilo CPU-Z).
+	  3.0: aba Testes (GPU pelo sobre-gpu, CPU, toque) e teste automático sobre-teste.

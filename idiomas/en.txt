@@ -1,0 +1,154 @@
+# Brisa Sobre — catálogo inglês (texto em português<TAB>tradução). Gerado/conferido por scripts/idioma.py.
+Sobre o tablet	About this tablet
+Processador	Processor
+Memória	Memory
+Bateria	Battery
+Gráficos e tela	Graphics and display
+Sistema	System
+Modelo	Model
+Frequência	Frequency
+Uso	Usage
+Temperatura	Temperature
+Carga média	Load average
+%ld MB usados de %ld MB	%ld MB used of %ld MB
+Livre	Free
+desligado	off
+CMA (vídeo)	CMA (video)
+%ld MB livres de %ld MB	%ld MB free of %ld MB
+carregador	charger
+carregando	charging
+descarregando	discharging
+cheia	full
+Carga	Charge
+Tensão	Voltage
+Corrente	Current
+Saúde	Health
+boa	good
+não encontrada	not found
+Alimentação	Power source
+bateria	battery
+reiniciando o módulo...	restarting the module...
+Rede	Network
+desconectado	disconnected
+Sinal	Signal
+Potência	TX power
+10 dBm (economia)	10 dBm (power saving)
+lima, ativa	lima, active
+sem driver	no driver
+Freq. GPU	GPU freq.
+ausente	not present
+Tela	Display
+%d×%d, %d bits, toque GSL1680	%d×%d, %d-bit, GSL1680 touch
+Brilho	Brightness
+%ld de %ld	%ld of %ld
+Ligado há	Uptime
+Cartão SD	SD card
+%s GB livres de %s GB	%s GB free of %s GB
+não montado	not mounted
+%.0f MB em RAM (initramfs)	%.0f MB in RAM (initramfs)
+Versão	Version
+Swap (SD)	Swap (SD)
+Resumo	Summary
+Energia	Power
+Armazen.	Storage
+Degraus (MHz)	Steps (MHz)
+Tempo por freq.	Time per freq.
+Trocas/s	Switches/s
+Interrupções/s	Interrupts/s
+Processos/s	Processes/s
+desde o boot	since boot
+Núcleos	Cores
+Governador	Governor
+Faixa	Range
+Trocas de freq.	Freq. changes
+Vídeo	Video
+ligado (GPU)	on (GPU)
+Áreas de troca	Swap areas
+Resolução	Resolution
+Painel	Panel
+Modo	Mode
+Luz de fundo	Backlight
+acesa	on
+apagada	off
+Toque	Touch
+Calibração	Calibration
+salva no cartão	saved on the card
+Estado	State
+Carga (AXP)	Charge (AXP)
+Ligado	Online
+Presente	Present
+Tensão mín.	Min. voltage
+Tensão máx.	Max. voltage
+Corrente de carga	Charge current
+Corrente máx.	Max. current
+real	real
+Registro	Log
+%d linhas	%d lines
+Montados	Mounted
+%s livres de %s (%s, %s)	%s free of %s (%s, %s)
+Volumes UBI (NAND)	UBI volumes (NAND)
+Partições da NAND	NAND partitions
+Recebido / enviado	Received / sent
+Agora	Now
+Roteador	Router
+Nome	Name
+Compilado	Built
+Raiz	Root
+Processos	Processes
+Criados desde o boot	Created since boot
+Idioma	Language
+Tema	Theme
+%.0f MB usados (memória interna)	%.0f MB used (internal memory)
+Testes	Tests
+Driver	Driver
+Render	Renderer
+LCD RGB 7" (simple-panel; liga pelo GPIO0 do AXP209)	7" RGB LCD (simple-panel; powered by AXP209 GPIO0)
+ainda não testado	not tested yet
+último teste: %s	last test: %s
+Centro	Center
+Borda de cima	Top edge
+Borda de baixo	Bottom edge
+Borda esquerda	Left edge
+Borda direita	Right edge
+Cantos	Corners
+MHz	MHz
+Carga: %.0f%%	Load: %.0f%%
+Pontos	Score
+Sob carga	Under load
+sem dados de frequência	no frequency data
+limitou a frequência	frequency was throttled
+ficou no máximo	stayed at maximum
+10 s de carga: pontos, frequência e temperatura.	10 s of load: score, frequency and temperature.
+Testar de novo	Test again
+Testar (10 s)	Test (10 s)
+Testando…	Testing…
+Testando a GPU…	Testing the GPU…
+%s q/s	%s fps
+Velocidade	Speed
+Quadros	Frames
+Erros do lima	lima errors
+sem acesso ao log	no access to the log
+houve erros	there were errors
+nenhum	none
+Situação	Status
+interrompido	interrupted
+não rodou (código %d)	did not run (code %d)
+8 s em tela cheia; tocar encerra.	8 s full screen; tap to stop.
+Testar (8 s)	Test (8 s)
+Erro médio	Average error
+Pior	Worst
+Pior região	Worst area
+Deriva ao soltar	Drift on release
+15 alvos: erro por região; desenhar livre.	15 targets: error per area; free drawing.
+Alvos	Targets
+Desenhar	Draw
+Calibrar…	Calibrate…
+Desenhe com o dedo	Draw with your finger
+Limpar	Clear
+Toque no centro do alvo azul (%d de %d)	Tap the center of the blue target (%d of %d)
+Longe demais do alvo: toque de novo, no centro.	Too far from the target: tap again, in the center.
+Toque e solte; o erro de cada região aparece no fim.	Tap and release; the error of each area shows at the end.
+Sair	Exit
+Erro médio %s px · pior %s px	Average error %s px · worst %s px
+Deriva ao soltar: %s px · setas = erro ×3	Drift on release: %s px · arrows = error ×3
+Repetir	Repeat
