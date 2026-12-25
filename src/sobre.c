@@ -717,16 +717,19 @@ static void desenha(void) {
     for (int i = 0; i < 6; i++) {
         double x = m + (i % 2) * (cw + m), y = top + (i / 2) * (ch + m); Cartao *c = &C[i];
         est_cartao(cr, x, y, cw, ch, 0);
-        est_cor(cr, T.destaque, 1); est_texto(cr, _(TIT[i]), x + 12, y + 21, 14, 1, 0, cw * 0.5);
+        double k = EST_FONTE > 1 ? EST_FONTE : 1;   /* F6: acima de 100% as linhas crescem; as que não cabem ficam para a aba (toque no cartão) */
+        est_cor(cr, T.destaque, 1); est_texto(cr, _(TIT[i]), x + 12, y + 21 * k, 14, 1, 0, cw * 0.5);
         if (c->cor_barra) {   /* barra de uso ao lado do título */
             double bx = x + cw * 0.52, bw = cw * 0.48 - 12;
             est_cor(cr, T.texto2, 0.2); est_ret(cr, bx, y + 11, bw, 9, 4.5); cairo_fill(cr);
             est_cor(cr, c->cor_barra, 1); est_ret(cr, bx, y + 11, bw * c->barra, 9, 4.5); cairo_fill(cr);
         }
-        double ly = y + 38, lh = (ch - 44) / (c->n > 5 ? c->n : 5);
-        for (int k = 0; k < c->n; k++) {
-            est_cor(cr, T.texto2, 1); est_texto(cr, c->rot[k], x + 12, ly + k * lh, 11.5, 0, 0, 92);
-            est_cor(cr, T.texto, 1); est_texto(cr, c->val[k], x + 108, ly + k * lh, 12, 1, 0, cw - 118);
+        double ly = y + 38 + 25 * (k - 1), lh = (ch - 44 - 25 * (k - 1)) / (c->n > 5 ? c->n : 5), rw = 92 * k;
+        if (rw > cw * 0.42) rw = cw * 0.42;
+        int nl = c->n; if (k > 1 && lh < 15 * k) { lh = 15 * k; nl = (int)((y + ch - 6 - ly) / lh) + 1; if (nl > c->n) nl = c->n; if (nl < 1) nl = 1; }
+        for (int j = 0; j < nl; j++) {
+            est_cor(cr, T.texto2, 1); est_texto(cr, c->rot[j], x + 12, ly + j * lh, 11.5, 0, 0, rw);
+            est_cor(cr, T.texto, 1); est_texto(cr, c->val[j], x + 16 + rw, ly + j * lh, 12, 1, 0, cw - rw - 26);
         }
         static const int ABA_DO_CARTAO[6] = {1, 3, 5, 7, 2, 8};
         zona(x, y, cw, ch, 100 + ABA_DO_CARTAO[i]);
@@ -753,6 +756,7 @@ static void toque_zona(int z) {
     }
 }
 int main(void) {
+    EST_TEXTO_RESPONSIVO = 1;   /* F6 (24/12): rótulos com limite abreviam/"…" em vez de encolher (docs/36 §18) */
     { const char *dd = getenv("SOBRE_DADOS"), *h = getenv("HOME");
       if (dd && *dd) snprintf(DADOS, sizeof DADOS, "%s", dd); else snprintf(DADOS, sizeof DADOS, "%s/.estacao", h && *h ? h : "/root"); }
     if (getenv("SOBRE_CPU_SEG")) { cpu_dur = atof(getenv("SOBRE_CPU_SEG")); if (cpu_dur < 1 || cpu_dur > 60) cpu_dur = 10; }
